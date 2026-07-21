@@ -14,12 +14,12 @@ $statusEstudo = $estudandoBackend ? "Sim" : "Não";
 
 
 echo "=== CARTÃO DE PERFIL === \n";
-echo "Nome: ".$nome."\n";
-echo "Idade: ".$idade."\n";
-echo "Altura: ".$alturaMetros."\n";
-echo "Estudando PHP: ".$statusEstudo."\n";
-echo "Linguagem: ".$linguagem."\n";
-echo "===========================";
+echo "Nome: {$nome}\n";
+echo "Idade: {$idade}\n";
+echo "Altura: {$alturaMetros}\n";
+echo "Estudando PHP: {$statusEstudo}\n";
+echo "Linguagem: {$linguagem}\n";
+echo "===========================\n";
 
 
 echo "=== DEBUG ===\n";
